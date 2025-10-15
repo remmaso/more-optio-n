@@ -1,0 +1,31 @@
+660:.footer-section h4 {
+661-    font-size: 1.2rem;
+662-    font-weight: 600;
+663-    margin-bottom: 1rem;
+664-}
+665-
+666:.footer-section p {
+667-    color: #ccc;
+668-    margin-bottom: 1rem;
+669-}
+670-
+671:.footer-section ul {
+672-    list-style: none;
+673-}
+674-
+675:.footer-section ul li {
+676-    margin-bottom: 0.5rem;
+677-}
+678-
+679:.footer-section ul li a {
+680-    color: #ccc;
+681-    text-decoration: none;
+682-    transition: var(--transition);
+683-}
+684-
+685:.footer-section ul li a:hover {
+686-    color: var(--primary-color);
+687-}
+688-
+689-.social-links {
+690-    display: flex;

@@ -1,0 +1,9 @@
+109:.dropdown-menu a {
+110-    display: block;
+111-    padding: 0.5rem 1.5rem;
+112-    color: var(--text-dark);
+--
+117:.dropdown-menu a:hover {
+118-    background: var(--bg-light);
+119-    color: var(--primary-color);
+120-}

@@ -1,0 +1,37 @@
+17-    <nav class="navbar">
+18-        <div class="nav-container">
+19-            <div class="nav-logo">
+20:                <img src="https://via.placeholder.com/150x50/000000/ffffff?text=HadzNexus" alt="UsefulHadzNexus Ltd">
+21-            </div>
+22-            <ul class="nav-menu">
+23-                <li class="nav-item">
+--
+179-                    </div>
+180-                </div>
+181-                <div class="about-image">
+182:                    <img src="https://via.placeholder.com/500x400/1a73e8/ffffff?text=About+Us" alt="About UsefulHadzNexus">
+183-                </div>
+184-            </div>
+185-        </div>
+--
+226-                <div class="contact-form">
+227-                    <form id="contactForm">
+228-                        <div class="form-group">
+229:                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+230-                        </div>
+231-                        <div class="form-group">
+232:                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+233-                        </div>
+234-                        <div class="form-group">
+235:                            <input type="tel" id="phone" name="phone" placeholder="Your Phone">
+236-                        </div>
+237-                        <div class="form-group">
+238-                            <select id="service" name="service" required>
+--
+244-                            </select>
+245-                        </div>
+246-                        <div class="form-group">
+247:                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+248-                        </div>
+249-                        <button type="submit" class="btn btn-primary">Send Message</button>
+250-                    </form>

@@ -1,0 +1,2 @@
+56:    .dropdown-menu {
+66:    .dropdown:hover .dropdown-menu {
